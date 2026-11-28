@@ -1,0 +1,135 @@
+{
+  "prior_selection_sha256": "ef7d016f56da66aaf28225d60a0b5b0e3f488501cb0f1e881d41ef0796e6b1b7",
+  "images": 10411,
+  "groups": 3361,
+  "baseline": {
+    "macro_auroc": 0.8672665710049988,
+    "macro_auprc": 0.3027762637081447,
+    "evaluable_labels": 14
+  },
+  "comparisons": [
+    {
+      "context": "other-findings-and-agreement",
+      "penalty": 0.025,
+      "macro_auroc": 0.867755804578807,
+      "macro_auprc": 0.30368113403519387,
+      "evaluable_labels": 14
+    },
+    {
+      "context": "other-findings-and-agreement",
+      "penalty": 0.125,
+      "macro_auroc": 0.8677512375141971,
+      "macro_auprc": 0.3034294596965525,
+      "evaluable_labels": 14
+    },
+    {
+      "context": "other-findings",
+      "penalty": 0.125,
+      "macro_auroc": 0.8675346015546525,
+      "macro_auprc": 0.30260259937493855,
+      "evaluable_labels": 14
+    },
+    {
+      "context": "other-findings",
+      "penalty": 0.025,
+      "macro_auroc": 0.8673862383252722,
+      "macro_auprc": 0.30290090797512353,
+      "evaluable_labels": 14
+    },
+    {
+      "context": "other-findings-and-agreement",
+      "penalty": 0.005,
+      "macro_auroc": 0.8667529522284142,
+      "macro_auprc": 0.30389877417200156,
+      "evaluable_labels": 14
+    },
+    {
+      "context": "other-findings",
+      "penalty": 0.005,
+      "macro_auroc": 0.8662769270315662,
+      "macro_auprc": 0.30188929326674613,
+      "evaluable_labels": 14
+    }
+  ],
+  "best_bootstrap": {
+    "valid_replicates": 1000,
+    "patients": 3361,
+    "macro_auroc_ci95": [
+      0.8590963295689602,
+      0.8750548764077483
+    ],
+    "macro_auprc_ci95": [
+      0.2854136332648609,
+      0.3277790779071225
+    ],
+    "paired_auroc_delta_ci95": [
+      -0.00020042196443904314,
+      0.0011069527221936103
+    ],
+    "paired_auprc_delta_ci95": [
+      -0.0008533588168214811,
+      0.002423852366521363
+    ]
+  },
+  "best_by_finding": {
+    "Atelectasis": {
+      "baseline_auroc": 0.8678742306449828,
+      "context_auroc": 0.8680750968577686
+    },
+    "Cardiomegaly": {
+      "baseline_auroc": 0.9383368122736586,
+      "context_auroc": 0.937660003502217
+    },
+    "Effusion": {
+      "baseline_auroc": 0.9146131187357514,
+      "context_auroc": 0.914366855750135
+    },
+    "Infiltration": {
+      "baseline_auroc": 0.7399558719580474,
+      "context_auroc": 0.7431166068024121
+    },
+    "Mass": {
+      "baseline_auroc": 0.8890785465518286,
+      "context_auroc": 0.8920755624806825
+    },
+    "Nodule": {
+      "baseline_auroc": 0.7994879995436208,
+      "context_auroc": 0.8019171493411916
+    },
+    "Pneumonia": {
+      "baseline_auroc": 0.7944944348945078,
+      "context_auroc": 0.7918247207843965
+    },
+    "Pneumothorax": {
+      "baseline_auroc": 0.9010502272282888,
+      "context_auroc": 0.9025158052532101
+    },
+    "Consolidation": {
+      "baseline_auroc": 0.8175974799931892,
+      "context_auroc": 0.8163783647291711
+    },
+    "Edema": {
+      "baseline_auroc": 0.9135477783748899,
+      "context_auroc": 0.913845925446055
+    },
+    "Emphysema": {
+      "baseline_auroc": 0.9437628215763265,
+      "context_auroc": 0.9436094235129604
+    },
+    "Fibrosis": {
+      "baseline_auroc": 0.8151560702223213,
+      "context_auroc": 0.8160614206711524
+    },
+    "Pleural_Thickening": {
+      "baseline_auroc": 0.845051350714054,
+      "context_auroc": 0.8458684796032956
+    },
+    "Hernia": {
+      "baseline_auroc": 0.9617252513585173,
+      "context_auroc": 0.9612658493686504
+    }
+  },
+  "improved_validation_auroc": true,
+  "official_test_evaluated": false,
+  "context_plan_sha256": "5d374eaa1b47b00543502830eb708f5e357f4340f209e55d2dfbbd887c6f85d5"
+}

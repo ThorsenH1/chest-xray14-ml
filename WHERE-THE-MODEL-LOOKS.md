@@ -1,12 +1,12 @@
 # See which parts of the image change the score
 
-![Generated chest X-ray, the added shadow before and after, and a heatmap of the full ensemble's response to local blur](examples/ensemble-region-probe.png)
+![Generated chest X-ray, the added shadow before and after, and the context model's response to local blur](examples/context-region-probe.png)
 
 1. Find the turquoise box. It shows where a faint bright patch was added to this generated chest image.
 2. Compare the two close-ups. They show the same area before and after the edit.
-3. Read the heatmap. Each probe starts from the edited image and blurs just one patch. The image goes through all three models, BioViL-T, ConvNeXt and CXR-CLIP, and the usual ensemble scoring steps. The orange outline shows the patch that changed the score most.
+3. Read the heatmap. Each probe starts from the edited image and blurs just one patch. The image goes through BioViL-T, ConvNeXt and CXR-CLIP. The final score includes the correction that uses the other findings. The orange outline shows the patch that changed the score most.
 
-**Red** means blurring lowered the effusion score. **Blue** means blurring raised it. The added shadow moved the score from **3.873% to 4.005%**. Blurring the orange patch, which overlaps part of the shadow, raised the score to **4.173%**. This was the largest change among the 49 patches tested. The heatmap measures how one image's score responds to blur. [Edited synthetic input](examples/phantom-edited.png) · [All measured probes](examples/ensemble-region-evidence.json)
+**Red** means blurring lowered the effusion score. **Blue** means blurring raised it. Adding the shadow moved the context model's score from **3.203% to 3.273%**. Blurring the orange patch, which overlaps part of the shadow, raised it to **3.411%**. This was the largest change among the 49 patches tested. The heatmap measures how one image's score responds to blur. [Edited synthetic input](examples/phantom-edited.png) · [All measured probes](examples/context-region-evidence.json) · [Heatmap for the original three-branch blend](examples/ensemble-region-probe.png)
 
 Effusion means fluid around a lung. The generated shadow is a visual teaching device. The [prediction walkthrough](WALKTHROUGH.md) shows how the model scores the unedited image.
 
@@ -34,9 +34,10 @@ Reproduce the peak audit with the locked BioViL-T model from [the research repor
 
 ## Reproduce the ensemble heatmap
 
-Use the three trained runs and the [384-pixel selection with per-finding weights](RESEARCH.md#adapt-cxr-clip-to-384-pixel-images). Omitting an input file regenerates the same phantom. To study a local frontal image, add `--image` with its path and keep the resulting figure with your local data. If you have a dataset annotation, give its four original pixel coordinates with `--reference-box LEFT TOP RIGHT BOTTOM`. Repeat the option for multiple boxes. The figure shows separate close-ups of the first reference box and the patch with the largest change in score.
+Use the three trained runs, the [384-pixel ranking lock](RESEARCH.md#adapt-cxr-clip-to-384-pixel-images), and the [finding-context plan](RESEARCH.md#test-evidence-from-the-other-findings). The command below regenerates the same phantom. To study a local frontal image, add `--image` with its path and keep the resulting figure with your local data. If you have a dataset annotation, give its four original pixel coordinates with `--reference-box LEFT TOP RIGHT BOTTOM`. Repeat the option for multiple boxes. The figure shows separate close-ups of the first reference box and the patch with the largest change in score.
 
 ```powershell
 & $p -m medimage.chest_ensemble_explain --selection "$highResRank/selection.json" --work $experiment `
-    --weights $hf --label Effusion --output "$highResRank/region-probe"
+    --weights $hf --context-plan "$contextEvaluation/context-plan.json" `
+    --label Effusion --output "$contextEvaluation/region-probe"
 ```

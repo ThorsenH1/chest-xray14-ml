@@ -314,3 +314,29 @@ $highResRank = "$experiment/evaluation/chest-cxrclip384-rank"
 ```
 
 The [prediction walkthrough](WALKTHROUGH.md) records each branch's contribution to one synthetic example.
+
+## Test evidence from the other findings
+
+Each image model produces 14 scores at once. The original blend uses only the three scores for the finding being predicted. I tested whether the other scores and the agreement between models provide useful extra evidence. Each finding gets a small additive correction learned from the scores on the same image. Model disagreement is measured from the three raw scores for that finding. The correction uses image model outputs as inputs and needs no exam metadata.
+
+On 10,411 validation images from 3,361 duplicate-aware patient groups, five fits each learned from four folds and scored the fifth. I compared two sets of inputs and three penalty strengths. The penalty reduces large adjustments and is stronger for findings with fewer examples. The strongest validation setup used the other findings and model agreement, with a penalty strength of 0.025. [All six validation results](figures/finding-context-validation.json)
+
+| Model | Validation AUROC | Official test AUROC | Test average precision | Test Brier score ↓ |
+| --- | ---: | ---: | ---: | ---: |
+| Three models with per-finding weights | 0.86727 | 0.83692 | 0.32143 | **0.05509** |
+| Per-finding weights with a context correction | **0.86776** | **0.83727** | **0.32211** | 0.05510 |
+
+The paired AUROC change was **+0.00036** with a 95% patient-bootstrap interval of **−0.00017 to +0.00087**. Mass had the largest gain at **+0.00414**. Infiltration fell by **0.00536**. The same 25,596 official test images and the same three sets of raw model outputs were used for both rows. The context model and its calibration were fitted on validation before comparing the official test scores. This test cohort also appeared in earlier rounds. [Aggregate test results](figures/finding-context-test.json)
+
+![Paired overall confidence intervals and changes in AUROC for every finding](figures/finding-context-test.png)
+
+Run this after training the three branches and saving their official test outputs in `$highResRank`.
+
+```powershell
+$contextEvaluation = "$experiment/evaluation/chest-finding-context"
+& $p -m medimage.chest_finding_context --base-lock "$highResEvaluation/selection.json" `
+    --rank-lock "$highResRank/selection.json" --cohort $cohort --previous $search --work $experiment `
+    --output $contextEvaluation --bootstrap 1000
+& $p -m medimage.chest_context_test --cohort $cohort --ranked $highResRank --extension $contextEvaluation `
+    --output "$contextEvaluation/test.json" --figure "$contextEvaluation/test.png" --bootstrap 1000
+```

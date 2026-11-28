@@ -1,6 +1,6 @@
 # Synthetic prediction example
 
-The shared engine generates the input as a deterministic mathematical pattern. The [384-pixel response with per-finding weights](highres-finding-weighted-ensemble.json) gives 14 calibrated scores and their validation thresholds. For effusion, the synthetic score is 0.0387 with a threshold of 0.3007. [See where blur changed the ensemble score](../WHERE-THE-MODEL-LOOKS.md)
+The shared engine generates a deterministic image. The [prediction with finding context](context-phantom.json) gives 14 calibrated scores and their validation thresholds. For effusion, the score is 0.0320 with a threshold of 0.2745. The [scoring trace](context-phantom-trace.json) shows how each model contributed and how the context correction changed the result. [See where blur changed the score](../WHERE-THE-MODEL-LOOKS.md)
 
 ![Synthetic input phantom.png](phantom.png)
 

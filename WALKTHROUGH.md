@@ -34,6 +34,26 @@ Use `$p`, `$experiment`, `$search`, and `$hf` from the [three-model workflow](RE
 
 Open the output and compare two findings. Each has its own threshold. Check that there are exactly 14 entries and that every calibrated score lies between 0 and 1. Freshly trained weights can produce different values.
 
+### Add the evidence from other findings
+
+The models still read the same pixels and produce the same raw scores. The additional step adjusts each finding using the other finding scores and the three models' disagreement. For the first image, it adds **−0.1485** to the effusion logit before applying the new calibration. The trace records the original and adjusted score so you can follow this change.
+
+| Generated image | Per-finding blend | Blend with finding context |
+| --- | ---: | ---: |
+| Original | 3.873% | 3.203% |
+| A faint shadow added near the lung base | 4.005% | 3.273% |
+
+The context model's validation threshold for this finding is **27.450%**. See the [original prediction](examples/context-phantom.json), the [edited prediction](examples/context-phantom-edited.json), or the [step-by-step trace](examples/context-phantom-trace.json).
+
+Use `$contextEvaluation` from the [training commands](RESEARCH.md#test-evidence-from-the-other-findings). Run the same command on `examples/phantom-edited.png` and use a second output path to reproduce the edited-image row.
+
+```powershell
+& $p -m medimage.auc_predict --selection "$highResRank/selection.json" --work $experiment `
+    --previous $search --original artifacts --weights $hf --image examples/phantom.png `
+    --context-plan "$contextEvaluation/context-plan.json" --output "$contextEvaluation/phantom.json" `
+    --trace "$contextEvaluation/phantom-trace.json"
+```
+
 ## 4. Understand the test result
 
 | What can go wrong | How the experiment addresses it |
@@ -43,4 +63,4 @@ Open the output and compare two findings. Each has its own threshold. Check that
 | A high validation score leads to a poor test choice | Freeze the selected ensemble and thresholds before scoring the official test |
 | A rare finding can have high AUROC with many false positives | Report average precision and per-finding results as well |
 
-The locked ensemble reached **0.83692 macro AUROC** and **0.32143 macro average precision** across 25,596 official test radiographs. AUROC describes ranking. Average precision reflects the tradeoff between finding positive examples and keeping predicted positives reliable. Emphysema reached 0.9437 AUROC and pneumonia reached 0.7401. The labels were derived from radiology reports. [Full benchmark report](RESEARCH.md)
+The blend with finding context reached **0.83727 macro AUROC** and **0.32211 macro average precision** across 25,596 official test radiographs. AUROC describes ranking. Average precision reflects the tradeoff between finding positive examples and keeping predicted positives reliable. The labels were derived from radiology reports. [Full benchmark report](RESEARCH.md)

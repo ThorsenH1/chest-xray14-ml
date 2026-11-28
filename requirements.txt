@@ -1,1 +1,1 @@
-medimage-ml-lab @ git+https://github.com/ThorsenH1/medimage-ml-lab.git@fd025471493b84cd7bf296305c849700211e8f46
+medimage-ml-lab @ git+https://github.com/ThorsenH1/medimage-ml-lab.git@51a22f0a5a8a89ed4b1ac247ad22d511acc815c9
