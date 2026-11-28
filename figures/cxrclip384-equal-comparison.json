@@ -1,0 +1,85 @@
+{
+  "reference_sha256": "4ce8be15897d30d8ac167eddc2ed82e4c7332379c2435a8c713d9d30126c56d6",
+  "candidate_sha256": "ef7d016f56da66aaf28225d60a0b5b0e3f488501cb0f1e881d41ef0796e6b1b7",
+  "test_rows": 25596,
+  "bootstrap_repeats": 1000,
+  "valid_replicates": 1000,
+  "patients": 2797,
+  "macro_auroc_ci95": [
+    0.8313342685453797,
+    0.8418461328843614
+  ],
+  "macro_auprc_ci95": [
+    0.30767624298749463,
+    0.3363572613571222
+  ],
+  "paired_auroc_delta_ci95": [
+    0.0009623964580649236,
+    0.0017379812085358854
+  ],
+  "paired_auprc_delta_ci95": [
+    0.002048369955178343,
+    0.004181720704539651
+  ],
+  "macro_auroc_delta": 0.0013498738714980973,
+  "macro_auprc_delta": 0.0030830833643316624,
+  "macro_brier_delta": -0.0002532489522871495,
+  "findings": {
+    "Atelectasis": {
+      "reference": 0.7919409673825306,
+      "candidate": 0.7935340402642928
+    },
+    "Cardiomegaly": {
+      "reference": 0.9014660653655086,
+      "candidate": 0.9025736437609105
+    },
+    "Effusion": {
+      "reference": 0.8457239792503587,
+      "candidate": 0.8461242183418208
+    },
+    "Infiltration": {
+      "reference": 0.7286851093621185,
+      "candidate": 0.729307003376915
+    },
+    "Mass": {
+      "reference": 0.839166672104104,
+      "candidate": 0.8398138870742774
+    },
+    "Nodule": {
+      "reference": 0.7887540689066944,
+      "candidate": 0.7947158745208817
+    },
+    "Pneumonia": {
+      "reference": 0.7425677024814439,
+      "candidate": 0.7401045708461548
+    },
+    "Pneumothorax": {
+      "reference": 0.9027244961902595,
+      "candidate": 0.905533927829659
+    },
+    "Consolidation": {
+      "reference": 0.7656337449289041,
+      "candidate": 0.7666624616290316
+    },
+    "Edema": {
+      "reference": 0.8678478835529624,
+      "candidate": 0.8678868394558881
+    },
+    "Emphysema": {
+      "reference": 0.9411934509652997,
+      "candidate": 0.9437326400161842
+    },
+    "Fibrosis": {
+      "reference": 0.8469919008938755,
+      "candidate": 0.8495300380492159
+    },
+    "Pleural_Thickening": {
+      "reference": 0.802524502966553,
+      "candidate": 0.805895978640833
+    },
+    "Hernia": {
+      "reference": 0.9327222338708943,
+      "candidate": 0.9314258886164112
+    }
+  }
+}

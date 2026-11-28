@@ -1,6 +1,6 @@
 {
   "label": "Effusion",
-  "selection_sha256": "d7bf640b78e565fe9960a13776a5cdc5ce41f81e3fc9de973c9ba745d95b8f46",
+  "selection_sha256": "ef7d016f56da66aaf28225d60a0b5b0e3f488501cb0f1e881d41ef0796e6b1b7",
   "image_kind": "deterministic generated phantom",
   "image_height_width": [
     512,
@@ -8,9 +8,9 @@
   ],
   "coordinate_system": "original image pixels, xyxy",
   "score_units": "calibrated research score on a 0\u20131 scale",
-  "unblurred_score": 0.03444509951682186,
-  "before_synthetic_edit": 0.03124035708124485,
-  "validation_threshold": 0.31789227081183263,
+  "unblurred_score": 0.04004914765344816,
+  "before_synthetic_edit": 0.03872887536191509,
+  "validation_threshold": 0.30072330116504126,
   "reference_boxes_xyxy": [
     [
       87,
@@ -27,8 +27,8 @@
         80,
         80
       ],
-      "score_after_blur": 0.03459647232453661,
-      "score_drop": -0.0001513728077147461
+      "score_after_blur": 0.04030042694348119,
+      "score_drop": -0.0002512792900330324
     },
     {
       "box_xyxy": [
@@ -37,8 +37,8 @@
         152,
         80
       ],
-      "score_after_blur": 0.03447412341912604,
-      "score_drop": -2.902390230417884e-05
+      "score_after_blur": 0.040218660323853274,
+      "score_drop": -0.00016951267040511697
     },
     {
       "box_xyxy": [
@@ -47,8 +47,8 @@
         224,
         80
       ],
-      "score_after_blur": 0.034479667497548605,
-      "score_drop": -3.456798072674211e-05
+      "score_after_blur": 0.04002454364708446,
+      "score_drop": 2.460400636369875e-05
     },
     {
       "box_xyxy": [
@@ -57,8 +57,8 @@
         296,
         80
       ],
-      "score_after_blur": 0.0340635689395271,
-      "score_drop": 0.00038153057729476553
+      "score_after_blur": 0.03962315819600135,
+      "score_drop": 0.0004259894574468043
     },
     {
       "box_xyxy": [
@@ -67,8 +67,8 @@
         368,
         80
       ],
-      "score_after_blur": 0.03451390451594367,
-      "score_drop": -6.880499912180482e-05
+      "score_after_blur": 0.040049832032794094,
+      "score_drop": -6.843793459374026e-07
     },
     {
       "box_xyxy": [
@@ -77,8 +77,8 @@
         440,
         80
       ],
-      "score_after_blur": 0.03448520693279763,
-      "score_drop": -4.010741597576528e-05
+      "score_after_blur": 0.040267088928544435,
+      "score_drop": -0.00021794127509627836
     },
     {
       "box_xyxy": [
@@ -87,8 +87,8 @@
         512,
         80
       ],
-      "score_after_blur": 0.034545941041729714,
-      "score_drop": -0.00010084152490785064
+      "score_after_blur": 0.0403263317308656,
+      "score_drop": -0.0002771840774174403
     },
     {
       "box_xyxy": [
@@ -97,8 +97,8 @@
         80,
         152
       ],
-      "score_after_blur": 0.034503168614209684,
-      "score_drop": -5.80690973878209e-05
+      "score_after_blur": 0.04029361910475255,
+      "score_drop": -0.00024447145130439274
     },
     {
       "box_xyxy": [
@@ -107,8 +107,8 @@
         152,
         152
       ],
-      "score_after_blur": 0.034580953141811026,
-      "score_drop": -0.00013585362498916287
+      "score_after_blur": 0.04024054257403174,
+      "score_drop": -0.00019139492058358604
     },
     {
       "box_xyxy": [
@@ -117,8 +117,8 @@
         224,
         152
       ],
-      "score_after_blur": 0.03447784524296721,
-      "score_drop": -3.274572614534593e-05
+      "score_after_blur": 0.04011665233555442,
+      "score_drop": -6.750468210626331e-05
     },
     {
       "box_xyxy": [
@@ -127,8 +127,8 @@
         296,
         152
       ],
-      "score_after_blur": 0.03365280430762869,
-      "score_drop": 0.0007922952091931751
+      "score_after_blur": 0.03921039025589414,
+      "score_drop": 0.00083875739755402
     },
     {
       "box_xyxy": [
@@ -137,8 +137,8 @@
         368,
         152
       ],
-      "score_after_blur": 0.03446783456920934,
-      "score_drop": -2.2735052387479193e-05
+      "score_after_blur": 0.040048691384020695,
+      "score_drop": 4.5626942746235244e-07
     },
     {
       "box_xyxy": [
@@ -147,8 +147,8 @@
         440,
         152
       ],
-      "score_after_blur": 0.03461052779805428,
-      "score_drop": -0.00016542828123241454
+      "score_after_blur": 0.040276890590250816,
+      "score_drop": -0.00022774293680265928
     },
     {
       "box_xyxy": [
@@ -157,8 +157,8 @@
         512,
         152
       ],
-      "score_after_blur": 0.03449938961484648,
-      "score_drop": -5.429009802461471e-05
+      "score_after_blur": 0.04022894919576695,
+      "score_drop": -0.0001798015423187943
     },
     {
       "box_xyxy": [
@@ -167,8 +167,8 @@
         80,
         224
       ],
-      "score_after_blur": 0.0344182905940117,
-      "score_drop": 2.680892281016478e-05
+      "score_after_blur": 0.04015906981788093,
+      "score_drop": -0.00010992216443277136
     },
     {
       "box_xyxy": [
@@ -177,8 +177,8 @@
         152,
         224
       ],
-      "score_after_blur": 0.03434261689451955,
-      "score_drop": 0.00010248262230231481
+      "score_after_blur": 0.039917594944966835,
+      "score_drop": 0.00013155270848132228
     },
     {
       "box_xyxy": [
@@ -187,8 +187,8 @@
         224,
         224
       ],
-      "score_after_blur": 0.03436890483674096,
-      "score_drop": 7.619468008090297e-05
+      "score_after_blur": 0.04033848180274729,
+      "score_drop": -0.0002893341492991308
     },
     {
       "box_xyxy": [
@@ -197,8 +197,8 @@
         296,
         224
       ],
-      "score_after_blur": 0.03341257623817709,
-      "score_drop": 0.0010325232786447744
+      "score_after_blur": 0.03924301582618296,
+      "score_drop": 0.0008061318272651954
     },
     {
       "box_xyxy": [
@@ -207,8 +207,8 @@
         368,
         224
       ],
-      "score_after_blur": 0.03435400493762425,
-      "score_drop": 9.109457919761338e-05
+      "score_after_blur": 0.04024124994515662,
+      "score_drop": -0.0001921022917084625
     },
     {
       "box_xyxy": [
@@ -217,8 +217,8 @@
         440,
         224
       ],
-      "score_after_blur": 0.03444354279750853,
-      "score_drop": 1.556719313330901e-06
+      "score_after_blur": 0.039950298200510034,
+      "score_drop": 9.884945293812258e-05
     },
     {
       "box_xyxy": [
@@ -227,8 +227,8 @@
         512,
         224
       ],
-      "score_after_blur": 0.034496129321119146,
-      "score_drop": -5.10298042972826e-05
+      "score_after_blur": 0.04017321925140671,
+      "score_drop": -0.0001240715979585541
     },
     {
       "box_xyxy": [
@@ -237,8 +237,8 @@
         80,
         296
       ],
-      "score_after_blur": 0.03446569065810051,
-      "score_drop": -2.059114127864886e-05
+      "score_after_blur": 0.04015031997433981,
+      "score_drop": -0.00010117232089165012
     },
     {
       "box_xyxy": [
@@ -247,8 +247,8 @@
         152,
         296
       ],
-      "score_after_blur": 0.03403055729964938,
-      "score_drop": 0.00041454221717248524
+      "score_after_blur": 0.03981885912947758,
+      "score_drop": 0.00023028852397057736
     },
     {
       "box_xyxy": [
@@ -257,8 +257,8 @@
         224,
         296
       ],
-      "score_after_blur": 0.034107295998559266,
-      "score_drop": 0.00033780351826259714
+      "score_after_blur": 0.04028270157677424,
+      "score_drop": -0.00023355392332607972
     },
     {
       "box_xyxy": [
@@ -267,8 +267,8 @@
         296,
         296
       ],
-      "score_after_blur": 0.03366572722149285,
-      "score_drop": 0.0007793722953290116
+      "score_after_blur": 0.039162187593229425,
+      "score_drop": 0.0008869600602187319
     },
     {
       "box_xyxy": [
@@ -277,8 +277,8 @@
         368,
         296
       ],
-      "score_after_blur": 0.03425312461303983,
-      "score_drop": 0.00019197490378203286
+      "score_after_blur": 0.04033414298292786,
+      "score_drop": -0.00028499532947970363
     },
     {
       "box_xyxy": [
@@ -287,8 +287,8 @@
         440,
         296
       ],
-      "score_after_blur": 0.03444046437489654,
-      "score_drop": 4.635141925321551e-06
+      "score_after_blur": 0.03998625824908326,
+      "score_drop": 6.28894043648992e-05
     },
     {
       "box_xyxy": [
@@ -297,8 +297,8 @@
         512,
         296
       ],
-      "score_after_blur": 0.03454767832253482,
-      "score_drop": -0.00010257880571295369
+      "score_after_blur": 0.040047968402141164,
+      "score_drop": 1.1792513069930344e-06
     },
     {
       "box_xyxy": [
@@ -307,8 +307,8 @@
         80,
         368
       ],
-      "score_after_blur": 0.03439479312625416,
-      "score_drop": 5.030639056770314e-05
+      "score_after_blur": 0.040126506569511985,
+      "score_drop": -7.735891606382855e-05
     },
     {
       "box_xyxy": [
@@ -317,8 +317,8 @@
         152,
         368
       ],
-      "score_after_blur": 0.036826480299183936,
-      "score_drop": -0.0023813807823620733
+      "score_after_blur": 0.041726256667506616,
+      "score_drop": -0.0016771090140584588
     },
     {
       "box_xyxy": [
@@ -327,8 +327,8 @@
         224,
         368
       ],
-      "score_after_blur": 0.03621511118017761,
-      "score_drop": -0.0017700116633557472
+      "score_after_blur": 0.04090709240970404,
+      "score_drop": -0.0008579447562558837
     },
     {
       "box_xyxy": [
@@ -337,8 +337,8 @@
         296,
         368
       ],
-      "score_after_blur": 0.03343461744070599,
-      "score_drop": 0.0010104820761158706
+      "score_after_blur": 0.03933294670950008,
+      "score_drop": 0.0007162009439480796
     },
     {
       "box_xyxy": [
@@ -347,8 +347,8 @@
         368,
         368
       ],
-      "score_after_blur": 0.034269360773527,
-      "score_drop": 0.00017573874329486483
+      "score_after_blur": 0.040131461209204786,
+      "score_drop": -8.231355575662874e-05
     },
     {
       "box_xyxy": [
@@ -357,8 +357,8 @@
         440,
         368
       ],
-      "score_after_blur": 0.03423381238491316,
-      "score_drop": 0.00021128713190870368
+      "score_after_blur": 0.03983045039388495,
+      "score_drop": 0.00021869725956320807
     },
     {
       "box_xyxy": [
@@ -367,8 +367,8 @@
         512,
         368
       ],
-      "score_after_blur": 0.03448765406935969,
-      "score_drop": -4.2554552537828194e-05
+      "score_after_blur": 0.03999222293014492,
+      "score_drop": 5.692472330323661e-05
     },
     {
       "box_xyxy": [
@@ -377,8 +377,8 @@
         80,
         440
       ],
-      "score_after_blur": 0.03446166339206114,
-      "score_drop": -1.6563875239274106e-05
+      "score_after_blur": 0.03982006809912777,
+      "score_drop": 0.0002290795543203883
     },
     {
       "box_xyxy": [
@@ -387,8 +387,8 @@
         152,
         440
       ],
-      "score_after_blur": 0.03411778243206168,
-      "score_drop": 0.00032731708476018556
+      "score_after_blur": 0.039830603346427546,
+      "score_drop": 0.0002185443070206114
     },
     {
       "box_xyxy": [
@@ -397,8 +397,8 @@
         224,
         440
       ],
-      "score_after_blur": 0.03403907456070304,
-      "score_drop": 0.0004060249561188209
+      "score_after_blur": 0.0396123912311339,
+      "score_drop": 0.00043675642231425643
     },
     {
       "box_xyxy": [
@@ -407,8 +407,8 @@
         296,
         440
       ],
-      "score_after_blur": 0.03371364467443955,
-      "score_drop": 0.0007314548423823161
+      "score_after_blur": 0.039756736941306964,
+      "score_drop": 0.00029241071214119313
     },
     {
       "box_xyxy": [
@@ -417,8 +417,8 @@
         368,
         440
       ],
-      "score_after_blur": 0.034283893815648836,
-      "score_drop": 0.00016120570117302696
+      "score_after_blur": 0.03983708761725909,
+      "score_drop": 0.00021206003618906566
     },
     {
       "box_xyxy": [
@@ -427,8 +427,8 @@
         440,
         440
       ],
-      "score_after_blur": 0.0344443228172374,
-      "score_drop": 7.766995844607494e-07
+      "score_after_blur": 0.03997296080163543,
+      "score_drop": 7.618685181273038e-05
     },
     {
       "box_xyxy": [
@@ -437,8 +437,8 @@
         512,
         440
       ],
-      "score_after_blur": 0.03424788164523654,
-      "score_drop": 0.00019721787158532428
+      "score_after_blur": 0.03966182712858311,
+      "score_drop": 0.0003873205248650438
     },
     {
       "box_xyxy": [
@@ -447,8 +447,8 @@
         80,
         512
       ],
-      "score_after_blur": 0.0344878831565875,
-      "score_drop": -4.278363976563393e-05
+      "score_after_blur": 0.04021639529588115,
+      "score_drop": -0.00016724764243299106
     },
     {
       "box_xyxy": [
@@ -457,8 +457,8 @@
         152,
         512
       ],
-      "score_after_blur": 0.03415170405462826,
-      "score_drop": 0.0002933954621936047
+      "score_after_blur": 0.039822285804153604,
+      "score_drop": 0.00022686184929455316
     },
     {
       "box_xyxy": [
@@ -467,8 +467,8 @@
         224,
         512
       ],
-      "score_after_blur": 0.03421735789650059,
-      "score_drop": 0.0002277416203212701
+      "score_after_blur": 0.0400274019150453,
+      "score_drop": 2.174573840285632e-05
     },
     {
       "box_xyxy": [
@@ -477,8 +477,8 @@
         296,
         512
       ],
-      "score_after_blur": 0.034201060095086555,
-      "score_drop": 0.00024403942173530785
+      "score_after_blur": 0.03957835471843525,
+      "score_drop": 0.00047079293501290503
     },
     {
       "box_xyxy": [
@@ -487,8 +487,8 @@
         368,
         512
       ],
-      "score_after_blur": 0.034334710969383765,
-      "score_drop": 0.00011038854743809778
+      "score_after_blur": 0.04015163646682582,
+      "score_drop": -0.00010248881337766164
     },
     {
       "box_xyxy": [
@@ -497,8 +497,8 @@
         440,
         512
       ],
-      "score_after_blur": 0.03420570679569356,
-      "score_drop": 0.0002393927211283009
+      "score_after_blur": 0.03993394466391572,
+      "score_drop": 0.0001152029895324369
     },
     {
       "box_xyxy": [
@@ -507,8 +507,8 @@
         512,
         512
       ],
-      "score_after_blur": 0.034410489828663716,
-      "score_drop": 3.460968815814647e-05
+      "score_after_blur": 0.04015424140850847,
+      "score_drop": -0.00010509375506031343
     }
   ],
   "components": {
@@ -520,21 +520,21 @@
       ],
       "unblurred_logit": -1.1278424263000488
     },
-    "convnext384": {
-      "checkpoint_sha256": "2ad7c4f8d51fa99e46ddf403451438b94c066306e01b589e02dfae9aaf828f40",
+    "convnext384-focal": {
+      "checkpoint_sha256": "69f2b59f6d91e950a7a0dae7b0b6c373c26bc998b04b95931a7c821177b28967",
       "input_shape": [
         384,
         384
       ],
-      "unblurred_logit": -3.564176082611084
+      "unblurred_logit": -1.5913457870483398
     },
-    "cxrswin224": {
-      "checkpoint_sha256": "fd6ce56982e9f7968fe150cce33c116e49e2a128ee1f4951055e9a2a795792bf",
+    "cxrswin384": {
+      "checkpoint_sha256": "0caf2d06f3980ce34f3fdbc673359e2bc45fdfaefef83877e76ef0bfd86a1b1b",
       "input_shape": [
-        224,
-        224
+        384,
+        384
       ],
-      "unblurred_logit": -4.435124397277832
+      "unblurred_logit": -3.775651454925537
     }
   }
 }

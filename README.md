@@ -2,9 +2,7 @@
 
 Group-aware training and calibrated prediction for 14 findings on frontal chest radiographs.
 
-**0.8350 macro AUROC** and **0.3154 macro average precision** on 25,596 official test images. The 95% patient-bootstrap AUROC interval is 0.8291–0.8401.
-
-A separate fixed focal-loss blend reached **0.8354 AUROC** and **0.3196 average precision** on the same test cohort. [Paired comparison](RESEARCH.md#give-easy-negatives-less-weight-during-training)
+**0.83692 macro AUROC** and **0.32143 macro average precision** on 25,596 official test images. The 95% patient-bootstrap AUROC interval is 0.83133–0.84185.
 
 The [research report](RESEARCH.md) shows how the selected ensemble weights BioViL-T, ConvNeXt and CXR-CLIP separately for each finding. It includes the validation ranking, paired test comparison and reproduction steps. [Original model search](REPORT.md) · [Search trajectories](figures/search.png)
 
@@ -16,9 +14,9 @@ See how a synthetic chest X-ray becomes 14 finding scores. The [walkthrough](WAL
 
 ## Benchmark
 
-![Finding-level test AUROC with equal weights and with weights fitted per finding](figures/ranking-comparison.png)
+![Finding-level test AUROC for the earlier and newer per-finding scoring rules](figures/cxrclip384-ranking-comparison.png)
 
-Fitting a separate blend per finding increased macro AUROC by 0.00115 over the previous equal-weight model on the same test set. [See the confidence intervals and how the weights were selected](RESEARCH.md#fit-a-different-blend-for-each-finding)
+The paired improvement was 0.00189 AUROC over the previous per-finding model on the same official test set. [Validation and paired test results](RESEARCH.md#adapt-cxr-clip-to-384-pixel-images)
 
 ## Dataset
 
@@ -67,10 +65,10 @@ The runner writes the initial experiment under `artifacts/` and the extended sea
 
 ## Predict from raw input
 
-Train the [three component models](RESEARCH.md#reproduce-the-selected-three-model-ensemble) and make the [validation lock with per-finding weights](RESEARCH.md#fit-a-different-blend-for-each-finding).
+Train the component models and make the [384-pixel validation lock with per-finding weights](RESEARCH.md#adapt-cxr-clip-to-384-pixel-images).
 
 ```powershell
-& $p -m medimage.auc_predict --selection "$rankEvaluation/selection.json" --work $experiment --previous $search --original artifacts --weights $hf --image 'C:/images/frontal.png' --output "$rankEvaluation/chest-prediction.json"
+& $p -m medimage.auc_predict --selection "$highResRank/selection.json" --work $experiment --previous $search --original artifacts --weights $hf --image 'C:/images/frontal.png' --output "$highResRank/chest-prediction.json"
 ```
 
 The [example](examples/README.md) runs the selected local models on deterministic synthetic inputs. This is a research and education project.

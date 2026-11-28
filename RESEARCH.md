@@ -277,3 +277,40 @@ The next resolution experiment starts from the selected 224-pixel CXR-CLIP check
 ```
 
 Add `cxrswin384=runs/chest-cxr-clip-swin384@chest384` to the existing candidate list. Compare the result with **0.86634 validation AUROC** before selecting a model for official test scoring.
+
+The 384-pixel branch peaked after epoch two at **0.85773 standalone validation AUROC**. Its 224-pixel parent reached **0.8478**. The validation search then combined BioViL-T, the focal ConvNeXt checkpoint, and the 384-pixel CXR-CLIP model. All three read 384 × 384 pixels. The equal-weight version reached 0.86659 validation AUROC. Three regularization strengths competed in patient-disjoint validation for per-finding weights. The selected weights improved validation AUROC to 0.86727 and were frozen before testing.
+
+| Model on the same official test cohort | Validation AUROC | Test AUROC | Test average precision | Test Brier score ↓ |
+| --- | ---: | ---: | ---: | ---: |
+| Earlier per-finding model | 0.86634 | 0.83502 | 0.31540 | 0.05548 |
+| New equal-weight model | 0.86659 | 0.83557 | 0.31835 | 0.05534 |
+| New per-finding model | **0.86727** | **0.83692** | **0.32143** | **0.05509** |
+
+The paired gain over the earlier per-finding model was **+0.00189 AUROC**, with a 95% patient-bootstrap interval of **+0.00011 to +0.00363**. The paired gain from fitting per-finding weights on the new branches was **+0.00135**, with an interval of **+0.00096 to +0.00174**. This experiment reuses the 25,596-image NIH benchmark from earlier rounds. [Paired comparison by finding](figures/cxrclip384-ranking-comparison.json) · [Paired equal-weight comparison](figures/cxrclip384-equal-comparison.json)
+
+Recreate the 1,024-recipe validation search with the earlier checkpoints and the two new runs. The equal-weight lock supplies the three components for the per-finding fit.
+
+```powershell
+$highResEvaluation = "$experiment/evaluation/chest-cxrclip384-lock"
+$highResPaths = @('--work', $experiment, '--previous', $search, '--cohort', $cohort, '--output', $highResEvaluation)
+& $p -m medimage.auc_selection lock chest @highResPaths `
+    --candidate 'chex224=runs/chest-chex224@previous-chest224' `
+    --candidate 'reference384=runs/chest-reference384@chest384' `
+    --candidate 'fusion-1=runs/chest-feature-fusion/recipe-1@previous-chest224' `
+    --candidate 'fusion-2=runs/chest-feature-fusion/recipe-2@previous-chest224' `
+    --candidate 'fusion-3=runs/chest-feature-fusion/recipe-3@previous-chest224' `
+    --candidate 'biovil384=runs/chest-biovil-384@chest384' `
+    --candidate 'convnext224=runs/chest-convnext224@previous-chest224' `
+    --candidate 'convnext384=runs/chest-convnext384@chest384' `
+    --candidate 'cxrswin224=runs/chest-cxr-clip-swin224@previous-chest224' `
+    --candidate 'convnext384-focal=runs/chest-convnext384-focal@chest384' `
+    --candidate 'cxrswin384=runs/chest-cxr-clip-swin384@chest384'
+& $p -m medimage.auc_selection test chest @highResPaths --weights $hf --reuse-components $jointEvaluation --bootstrap 1000
+$highResRank = "$experiment/evaluation/chest-cxrclip384-rank"
+& $p -m medimage.chest_rank_blend --base-lock "$highResEvaluation/selection.json" `
+    --work $experiment --previous $search --cohort $cohort --score-space raw --output $highResRank
+& $p -m medimage.auc_selection test chest --work $experiment --previous $search --cohort $cohort `
+    --weights $hf --output $highResRank --reuse-components $highResEvaluation --bootstrap 1000
+```
+
+The [prediction walkthrough](WALKTHROUGH.md) records each branch's contribution to one synthetic example.

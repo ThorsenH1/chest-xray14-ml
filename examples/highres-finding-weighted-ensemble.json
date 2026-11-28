@@ -1,0 +1,80 @@
+{
+  "task": "chest",
+  "purpose": "research and education",
+  "projections": [
+    "frontal"
+  ],
+  "selection_sha256": "ef7d016f56da66aaf28225d60a0b5b0e3f488501cb0f1e881d41ef0796e6b1b7",
+  "scores": {
+    "Atelectasis": {
+      "probability": 0.04136063368038649,
+      "validation_threshold": 0.228148563946677,
+      "threshold_crossed": false
+    },
+    "Cardiomegaly": {
+      "probability": 0.0018322753622026754,
+      "validation_threshold": 0.16477791160082575,
+      "threshold_crossed": false
+    },
+    "Effusion": {
+      "probability": 0.03872887536191509,
+      "validation_threshold": 0.30072330116504126,
+      "threshold_crossed": false
+    },
+    "Infiltration": {
+      "probability": 0.1239956654811169,
+      "validation_threshold": 0.21726027843803028,
+      "threshold_crossed": false
+    },
+    "Mass": {
+      "probability": 0.013137326769479762,
+      "validation_threshold": 0.13645271589889502,
+      "threshold_crossed": false
+    },
+    "Nodule": {
+      "probability": 0.0032835667496971766,
+      "validation_threshold": 0.19615924820456135,
+      "threshold_crossed": false
+    },
+    "Pneumonia": {
+      "probability": 0.012716209873866452,
+      "validation_threshold": 0.06628811983826707,
+      "threshold_crossed": false
+    },
+    "Pneumothorax": {
+      "probability": 0.002700604857868355,
+      "validation_threshold": 0.1549696630532146,
+      "threshold_crossed": false
+    },
+    "Consolidation": {
+      "probability": 0.025881994522232884,
+      "validation_threshold": 0.1258764696656066,
+      "threshold_crossed": false
+    },
+    "Edema": {
+      "probability": 0.012387978970325678,
+      "validation_threshold": 0.1816469881017385,
+      "threshold_crossed": false
+    },
+    "Emphysema": {
+      "probability": 0.0002472268013986344,
+      "validation_threshold": 0.1665420871142317,
+      "threshold_crossed": false
+    },
+    "Fibrosis": {
+      "probability": 0.0007936347897817259,
+      "validation_threshold": 0.10258738176149264,
+      "threshold_crossed": false
+    },
+    "Pleural_Thickening": {
+      "probability": 0.0032780242455008996,
+      "validation_threshold": 0.12885777209395105,
+      "threshold_crossed": false
+    },
+    "Hernia": {
+      "probability": 0.0002583322236374511,
+      "validation_threshold": 0.17730258184276387,
+      "threshold_crossed": false
+    }
+  }
+}
