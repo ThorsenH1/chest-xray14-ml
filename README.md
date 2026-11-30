@@ -2,6 +2,8 @@
 
 Group-aware training and calibrated prediction for 14 findings on frontal chest radiographs.
 
+[Final research report](FINAL-REPORT.md) · [False-negative and review-load audit](figures/closing-threshold-audit.json)
+
 The highest measured result is **0.83727 macro AUROC** and **0.32211 macro average precision** on 25,596 official test images. The 95% patient-bootstrap AUROC interval is 0.83182–0.84220. [Compare the result with the simpler ensemble](RESEARCH.md#test-evidence-from-the-other-findings)
 
 The [research report](RESEARCH.md) shows how the selected ensemble weights BioViL-T, ConvNeXt and CXR-CLIP separately for each finding. It includes the validation ranking, paired test comparison and reproduction steps. [Original model search](REPORT.md) · [Search trajectories](figures/search.png)

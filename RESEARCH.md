@@ -340,3 +340,25 @@ $contextEvaluation = "$experiment/evaluation/chest-finding-context"
 & $p -m medimage.chest_context_test --cohort $cohort --ranked $highResRank --extension $contextEvaluation `
     --output "$contextEvaluation/test.json" --figure "$contextEvaluation/test.png" --bootstrap 1000
 ```
+
+## Compare a chest image with similar training images
+
+I tested whether scores from visually similar past images could improve the finding-context model. The search used existing DINOv2 and EfficientNet features from whole images and smaller regions. For each validation image the search retained at most one neighbor from a duplicate-aware training patient group. Similarity weights combined their known training labels. The search bank contained 76,084 training images and excluded every validation group.
+
+| Similarity features | Neighbor groups | Retrieval AUROC | Finding-context model with retrieval |
+| --- | ---: | ---: | ---: |
+| DINOv2 | 16 | 0.63123 | 0.86765 |
+| DINOv2 | 48 | 0.67029 | 0.86775 |
+| DINOv2 | 128 | **0.69155** | **0.86777** |
+| EfficientNet | 16 | 0.61169 | 0.86764 |
+| EfficientNet | 48 | 0.65417 | 0.86768 |
+| EfficientNet | 128 | 0.67610 | 0.86770 |
+
+The retrieval correction was fitted on four validation folds and scored on the fifth. The existing model achieved **0.86776** without retrieval. The best retrieval variant gained about **0.00002**, with a paired 95% patient-group bootstrap range of **−0.00015 to +0.00020**. I kept this comparison on validation because the measured change was small relative to the uncertainty. [Aggregate validation results](figures/image-neighbor-validation.json)
+
+```powershell
+& $p -m medimage.chest_image_neighbors --base-lock "$highResEvaluation/selection.json" `
+    --rank-lock "$highResRank/selection.json" --context $contextEvaluation --cohort $cohort `
+    --features "$search/features/chest" --previous $search --work $experiment `
+    --output "$contextEvaluation/image-neighbor-validation.json"
+```

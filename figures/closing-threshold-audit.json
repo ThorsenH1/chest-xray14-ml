@@ -1,0 +1,1039 @@
+{
+  "evaluation": "official NIH test, grouped validation threshold selection",
+  "test_images": 25596,
+  "validation_images": 10411,
+  "test_patients": 2797,
+  "macro_test": {
+    "original": {
+      "sensitivity": 0.44244053766299246,
+      "specificity": 0.9059033224158205,
+      "flag_fraction": 0.12340376844596256
+    },
+    "validation_90": {
+      "sensitivity": 0.9300473393853387,
+      "specificity": 0.49743045441288125,
+      "flag_fraction": 0.5298791105753132
+    },
+    "validation_95": {
+      "sensitivity": 0.9658663390216111,
+      "specificity": 0.36290890468638254,
+      "flag_fraction": 0.6565758042551292
+    }
+  },
+  "finding_image_pair_counts": {
+    "original": {
+      "tp": 15614,
+      "fn": 11592,
+      "fp": 28607,
+      "tn": 302531
+    },
+    "validation_90": {
+      "tp": 25550,
+      "fn": 1656,
+      "fp": 164329,
+      "tn": 166809
+    },
+    "validation_95": {
+      "tp": 26542,
+      "fn": 664,
+      "fp": 208738,
+      "tn": 122400
+    }
+  },
+  "findings": {
+    "Atelectasis": {
+      "original": {
+        "threshold": 0.22217749133100834,
+        "validation": {
+          "tp": 635,
+          "fn": 422,
+          "fp": 885,
+          "tn": 8469,
+          "n": 10411,
+          "sensitivity": 0.6007568590350048,
+          "specificity": 0.9053880692751763,
+          "flag_fraction": 0.14599942368648544
+        },
+        "test": {
+          "tp": 1767,
+          "fn": 1512,
+          "fp": 3369,
+          "tn": 18948,
+          "n": 25596,
+          "sensitivity": 0.5388838060384263,
+          "specificity": 0.8490388493077027,
+          "flag_fraction": 0.20065635255508674
+        }
+      },
+      "validation_90": {
+        "threshold": 0.050440814554762826,
+        "validation": {
+          "tp": 952,
+          "fn": 105,
+          "fp": 3353,
+          "tn": 6001,
+          "n": 10411,
+          "sensitivity": 0.9006622516556292,
+          "specificity": 0.6415437246097926,
+          "flag_fraction": 0.4135049466909999
+        },
+        "test": {
+          "tp": 3019,
+          "fn": 260,
+          "fp": 12825,
+          "tn": 9492,
+          "n": 25596,
+          "sensitivity": 0.9207075327843854,
+          "specificity": 0.4253259846753596,
+          "flag_fraction": 0.6190029692139397
+        }
+      },
+      "validation_95": {
+        "threshold": 0.02844777330474263,
+        "validation": {
+          "tp": 1005,
+          "fn": 52,
+          "fp": 4574,
+          "tn": 4780,
+          "n": 10411,
+          "sensitivity": 0.9508041627246925,
+          "specificity": 0.5110113320504597,
+          "flag_fraction": 0.5358755162808568
+        },
+        "test": {
+          "tp": 3165,
+          "fn": 114,
+          "fp": 15877,
+          "tn": 6440,
+          "n": 25596,
+          "sensitivity": 0.9652333028362305,
+          "specificity": 0.2885692521396245,
+          "flag_fraction": 0.7439443663072355
+        }
+      }
+    },
+    "Cardiomegaly": {
+      "original": {
+        "threshold": 0.18528032071015593,
+        "validation": {
+          "tp": 83,
+          "fn": 99,
+          "fp": 153,
+          "tn": 10076,
+          "n": 10411,
+          "sensitivity": 0.45604395604395603,
+          "specificity": 0.985042526151139,
+          "flag_fraction": 0.022668331572375373
+        },
+        "test": {
+          "tp": 458,
+          "fn": 611,
+          "fp": 601,
+          "tn": 23926,
+          "n": 25596,
+          "sensitivity": 0.4284377923292797,
+          "specificity": 0.9754963917315611,
+          "flag_fraction": 0.041373652133145804
+        }
+      },
+      "validation_90": {
+        "threshold": 0.014926740024128235,
+        "validation": {
+          "tp": 164,
+          "fn": 18,
+          "fp": 1644,
+          "tn": 8585,
+          "n": 10411,
+          "sensitivity": 0.9010989010989011,
+          "specificity": 0.8392804770749829,
+          "flag_fraction": 0.17366247238497742
+        },
+        "test": {
+          "tp": 917,
+          "fn": 152,
+          "fp": 5518,
+          "tn": 19009,
+          "n": 25596,
+          "sensitivity": 0.8578110383536015,
+          "specificity": 0.7750234435520039,
+          "flag_fraction": 0.25140646976090014
+        }
+      },
+      "validation_95": {
+        "threshold": 0.00819746680517948,
+        "validation": {
+          "tp": 173,
+          "fn": 9,
+          "fp": 2578,
+          "tn": 7651,
+          "n": 10411,
+          "sensitivity": 0.9505494505494505,
+          "specificity": 0.74797145371004,
+          "flag_fraction": 0.2642397464220536
+        },
+        "test": {
+          "tp": 986,
+          "fn": 83,
+          "fp": 8269,
+          "tn": 16258,
+          "n": 25596,
+          "sensitivity": 0.9223573433115061,
+          "specificity": 0.6628613364863212,
+          "flag_fraction": 0.3615799343647445
+        }
+      }
+    },
+    "Effusion": {
+      "original": {
+        "threshold": 0.2745016729909082,
+        "validation": {
+          "tp": 670,
+          "fn": 336,
+          "fp": 571,
+          "tn": 8834,
+          "n": 10411,
+          "sensitivity": 0.6660039761431411,
+          "specificity": 0.9392876129718235,
+          "flag_fraction": 0.11920084525982134
+        },
+        "test": {
+          "tp": 3034,
+          "fn": 1624,
+          "fp": 3172,
+          "tn": 17766,
+          "n": 25596,
+          "sensitivity": 0.6513525118076428,
+          "specificity": 0.8485051103257235,
+          "flag_fraction": 0.24245975933739647
+        }
+      },
+      "validation_90": {
+        "threshold": 0.05467656374428097,
+        "validation": {
+          "tp": 906,
+          "fn": 100,
+          "fp": 2226,
+          "tn": 7179,
+          "n": 10411,
+          "sensitivity": 0.9005964214711729,
+          "specificity": 0.763317384370016,
+          "flag_fraction": 0.3008356545961003
+        },
+        "test": {
+          "tp": 4422,
+          "fn": 236,
+          "fp": 11310,
+          "tn": 9628,
+          "n": 25596,
+          "sensitivity": 0.9493344783168742,
+          "specificity": 0.4598337950138504,
+          "flag_fraction": 0.6146272855133614
+        }
+      },
+      "validation_95": {
+        "threshold": 0.0262507572621631,
+        "validation": {
+          "tp": 956,
+          "fn": 50,
+          "fp": 3484,
+          "tn": 5921,
+          "n": 10411,
+          "sensitivity": 0.9502982107355865,
+          "specificity": 0.629558745348219,
+          "flag_fraction": 0.426472000768418
+        },
+        "test": {
+          "tp": 4575,
+          "fn": 83,
+          "fp": 14756,
+          "tn": 6182,
+          "n": 25596,
+          "sensitivity": 0.9821811936453414,
+          "specificity": 0.29525265068296874,
+          "flag_fraction": 0.7552351929989061
+        }
+      }
+    },
+    "Infiltration": {
+      "original": {
+        "threshold": 0.17354257378249513,
+        "validation": {
+          "tp": 1024,
+          "fn": 664,
+          "fp": 2297,
+          "tn": 6426,
+          "n": 10411,
+          "sensitivity": 0.6066350710900474,
+          "specificity": 0.7366731629026712,
+          "flag_fraction": 0.3189895303044856
+        },
+        "test": {
+          "tp": 4966,
+          "fn": 1146,
+          "fp": 9826,
+          "tn": 9658,
+          "n": 25596,
+          "sensitivity": 0.8125,
+          "specificity": 0.49568877027304453,
+          "flag_fraction": 0.57790279731208
+        }
+      },
+      "validation_90": {
+        "threshold": 0.09857132871977693,
+        "validation": {
+          "tp": 1520,
+          "fn": 168,
+          "fp": 5387,
+          "tn": 3336,
+          "n": 10411,
+          "sensitivity": 0.9004739336492891,
+          "specificity": 0.3824372348962513,
+          "flag_fraction": 0.6634329075016809
+        },
+        "test": {
+          "tp": 5793,
+          "fn": 319,
+          "fp": 15357,
+          "tn": 4127,
+          "n": 25596,
+          "sensitivity": 0.9478075916230366,
+          "specificity": 0.21181482241839458,
+          "flag_fraction": 0.8263009845288326
+        }
+      },
+      "validation_95": {
+        "threshold": 0.07002991782535858,
+        "validation": {
+          "tp": 1604,
+          "fn": 84,
+          "fp": 6494,
+          "tn": 2229,
+          "n": 10411,
+          "sensitivity": 0.9502369668246445,
+          "specificity": 0.25553135389200965,
+          "flag_fraction": 0.7778311401402362
+        },
+        "test": {
+          "tp": 5996,
+          "fn": 116,
+          "fp": 17401,
+          "tn": 2083,
+          "n": 25596,
+          "sensitivity": 0.981020942408377,
+          "specificity": 0.10690823239581194,
+          "flag_fraction": 0.914088138771683
+        }
+      }
+    },
+    "Mass": {
+      "original": {
+        "threshold": 0.18530791374476246,
+        "validation": {
+          "tp": 269,
+          "fn": 238,
+          "fp": 412,
+          "tn": 9492,
+          "n": 10411,
+          "sensitivity": 0.5305719921104537,
+          "specificity": 0.9584006462035541,
+          "flag_fraction": 0.06541158390164249
+        },
+        "test": {
+          "tp": 838,
+          "fn": 910,
+          "fp": 1449,
+          "tn": 22399,
+          "n": 25596,
+          "sensitivity": 0.4794050343249428,
+          "specificity": 0.939240187856424,
+          "flag_fraction": 0.08934989842162838
+        }
+      },
+      "validation_90": {
+        "threshold": 0.02521966308494366,
+        "validation": {
+          "tp": 457,
+          "fn": 50,
+          "fp": 2820,
+          "tn": 7084,
+          "n": 10411,
+          "sensitivity": 0.9013806706114399,
+          "specificity": 0.7152665589660743,
+          "flag_fraction": 0.3147632311977716
+        },
+        "test": {
+          "tp": 1619,
+          "fn": 129,
+          "fp": 12643,
+          "tn": 11205,
+          "n": 25596,
+          "sensitivity": 0.9262013729977117,
+          "specificity": 0.46985072123448507,
+          "flag_fraction": 0.5571964369432724
+        }
+      },
+      "validation_95": {
+        "threshold": 0.014322546303342936,
+        "validation": {
+          "tp": 482,
+          "fn": 25,
+          "fp": 4580,
+          "tn": 5324,
+          "n": 10411,
+          "sensitivity": 0.9506903353057199,
+          "specificity": 0.5375605815831987,
+          "flag_fraction": 0.4862165017769667
+        },
+        "test": {
+          "tp": 1703,
+          "fn": 45,
+          "fp": 17039,
+          "tn": 6809,
+          "n": 25596,
+          "sensitivity": 0.9742562929061785,
+          "specificity": 0.28551660516605165,
+          "flag_fraction": 0.732223784966401
+        }
+      }
+    },
+    "Nodule": {
+      "original": {
+        "threshold": 0.1400807845828195,
+        "validation": {
+          "tp": 244,
+          "fn": 326,
+          "fp": 561,
+          "tn": 9280,
+          "n": 10411,
+          "sensitivity": 0.4280701754385965,
+          "specificity": 0.9429935982115638,
+          "flag_fraction": 0.0773220632023821
+        },
+        "test": {
+          "tp": 620,
+          "fn": 1003,
+          "fp": 1663,
+          "tn": 22310,
+          "n": 25596,
+          "sensitivity": 0.3820086260012323,
+          "specificity": 0.9306302924122972,
+          "flag_fraction": 0.08919362400375058
+        }
+      },
+      "validation_90": {
+        "threshold": 0.025582797420067263,
+        "validation": {
+          "tp": 513,
+          "fn": 57,
+          "fp": 5477,
+          "tn": 4364,
+          "n": 10411,
+          "sensitivity": 0.9,
+          "specificity": 0.4434508688141449,
+          "flag_fraction": 0.5753529920276631
+        },
+        "test": {
+          "tp": 1504,
+          "fn": 119,
+          "fp": 15234,
+          "tn": 8739,
+          "n": 25596,
+          "sensitivity": 0.9266789895255699,
+          "specificity": 0.36453510198973843,
+          "flag_fraction": 0.6539303016096265
+        }
+      },
+      "validation_95": {
+        "threshold": 0.016122034706236462,
+        "validation": {
+          "tp": 542,
+          "fn": 28,
+          "fp": 7523,
+          "tn": 2318,
+          "n": 10411,
+          "sensitivity": 0.9508771929824561,
+          "specificity": 0.23554516817396606,
+          "flag_fraction": 0.7746614158102008
+        },
+        "test": {
+          "tp": 1591,
+          "fn": 32,
+          "fp": 19801,
+          "tn": 4172,
+          "n": 25596,
+          "sensitivity": 0.9802834257547751,
+          "specificity": 0.17402911608893337,
+          "flag_fraction": 0.8357555868104392
+        }
+      }
+    },
+    "Pneumonia": {
+      "original": {
+        "threshold": 0.06673114823695366,
+        "validation": {
+          "tp": 12,
+          "fn": 89,
+          "fp": 130,
+          "tn": 10180,
+          "n": 10411,
+          "sensitivity": 0.1188118811881188,
+          "specificity": 0.9873908826382153,
+          "flag_fraction": 0.01363941984439535
+        },
+        "test": {
+          "tp": 62,
+          "fn": 493,
+          "fp": 646,
+          "tn": 24395,
+          "n": 25596,
+          "sensitivity": 0.11171171171171171,
+          "specificity": 0.9742023082145281,
+          "flag_fraction": 0.027660571964369433
+        }
+      },
+      "validation_90": {
+        "threshold": 0.005203518408870156,
+        "validation": {
+          "tp": 91,
+          "fn": 10,
+          "fp": 4947,
+          "tn": 5363,
+          "n": 10411,
+          "sensitivity": 0.900990099009901,
+          "specificity": 0.5201745877788555,
+          "flag_fraction": 0.483911247718759
+        },
+        "test": {
+          "tp": 504,
+          "fn": 51,
+          "fp": 16469,
+          "tn": 8572,
+          "n": 25596,
+          "sensitivity": 0.9081081081081082,
+          "specificity": 0.34231859750009985,
+          "flag_fraction": 0.6631114236599469
+        }
+      },
+      "validation_95": {
+        "threshold": 0.003984406493311699,
+        "validation": {
+          "tp": 96,
+          "fn": 5,
+          "fp": 6263,
+          "tn": 4047,
+          "n": 10411,
+          "sensitivity": 0.9504950495049505,
+          "specificity": 0.3925315227934045,
+          "flag_fraction": 0.6107962731726059
+        },
+        "test": {
+          "tp": 524,
+          "fn": 31,
+          "fp": 18802,
+          "tn": 6239,
+          "n": 25596,
+          "sensitivity": 0.9441441441441442,
+          "specificity": 0.24915139171758316,
+          "flag_fraction": 0.7550398499765588
+        }
+      }
+    },
+    "Pneumothorax": {
+      "original": {
+        "threshold": 0.17748018509602198,
+        "validation": {
+          "tp": 173,
+          "fn": 162,
+          "fp": 294,
+          "tn": 9782,
+          "n": 10411,
+          "sensitivity": 0.5164179104477612,
+          "specificity": 0.9708217546645495,
+          "flag_fraction": 0.044856401882624145
+        },
+        "test": {
+          "tp": 1759,
+          "fn": 906,
+          "fp": 1971,
+          "tn": 20960,
+          "n": 25596,
+          "sensitivity": 0.6600375234521576,
+          "specificity": 0.9140464872879508,
+          "flag_fraction": 0.14572589467104236
+        }
+      },
+      "validation_90": {
+        "threshold": 0.015198932469384953,
+        "validation": {
+          "tp": 302,
+          "fn": 33,
+          "fp": 2902,
+          "tn": 7174,
+          "n": 10411,
+          "sensitivity": 0.9014925373134328,
+          "specificity": 0.7119888844779675,
+          "flag_fraction": 0.30775141677072326
+        },
+        "test": {
+          "tp": 2551,
+          "fn": 114,
+          "fp": 9020,
+          "tn": 13911,
+          "n": 25596,
+          "sensitivity": 0.9572232645403377,
+          "specificity": 0.6066460250316166,
+          "flag_fraction": 0.4520628223159869
+        }
+      },
+      "validation_95": {
+        "threshold": 0.007600032467694385,
+        "validation": {
+          "tp": 319,
+          "fn": 16,
+          "fp": 4684,
+          "tn": 5392,
+          "n": 10411,
+          "sensitivity": 0.9522388059701492,
+          "specificity": 0.5351329892814609,
+          "flag_fraction": 0.4805494188838728
+        },
+        "test": {
+          "tp": 2623,
+          "fn": 42,
+          "fp": 13065,
+          "tn": 9866,
+          "n": 25596,
+          "sensitivity": 0.9842401500938086,
+          "specificity": 0.4302472635297196,
+          "flag_fraction": 0.6129082669167057
+        }
+      }
+    },
+    "Consolidation": {
+      "original": {
+        "threshold": 0.13822572341451742,
+        "validation": {
+          "tp": 98,
+          "fn": 245,
+          "fp": 402,
+          "tn": 9666,
+          "n": 10411,
+          "sensitivity": 0.2857142857142857,
+          "specificity": 0.9600715137067938,
+          "flag_fraction": 0.048026126212659684
+        },
+        "test": {
+          "tp": 667,
+          "fn": 1148,
+          "fp": 2675,
+          "tn": 21106,
+          "n": 25596,
+          "sensitivity": 0.3674931129476584,
+          "specificity": 0.8875152432614272,
+          "flag_fraction": 0.1305672761368964
+        }
+      },
+      "validation_90": {
+        "threshold": 0.013462848254002409,
+        "validation": {
+          "tp": 309,
+          "fn": 34,
+          "fp": 4808,
+          "tn": 5260,
+          "n": 10411,
+          "sensitivity": 0.9008746355685131,
+          "specificity": 0.5224473579658323,
+          "flag_fraction": 0.49149937566035923
+        },
+        "test": {
+          "tp": 1781,
+          "fn": 34,
+          "fp": 18479,
+          "tn": 5302,
+          "n": 25596,
+          "sensitivity": 0.981267217630854,
+          "specificity": 0.22295109541230393,
+          "flag_fraction": 0.7915299265510236
+        }
+      },
+      "validation_95": {
+        "threshold": 0.00882531785171952,
+        "validation": {
+          "tp": 326,
+          "fn": 17,
+          "fp": 6209,
+          "tn": 3859,
+          "n": 10411,
+          "sensitivity": 0.9504373177842566,
+          "specificity": 0.38329360349622565,
+          "flag_fraction": 0.6277014695994622
+        },
+        "test": {
+          "tp": 1805,
+          "fn": 10,
+          "fp": 20519,
+          "tn": 3262,
+          "n": 25596,
+          "sensitivity": 0.9944903581267218,
+          "specificity": 0.13716832765653253,
+          "flag_fraction": 0.872167526175965
+        }
+      }
+    },
+    "Edema": {
+      "original": {
+        "threshold": 0.18647864268883946,
+        "validation": {
+          "tp": 44,
+          "fn": 115,
+          "fp": 91,
+          "tn": 10161,
+          "n": 10411,
+          "sensitivity": 0.27672955974842767,
+          "specificity": 0.991123683183769,
+          "flag_fraction": 0.012967054077418116
+        },
+        "test": {
+          "tp": 247,
+          "fn": 678,
+          "fp": 677,
+          "tn": 23994,
+          "n": 25596,
+          "sensitivity": 0.267027027027027,
+          "specificity": 0.9725588747922662,
+          "flag_fraction": 0.03609939052977028
+        }
+      },
+      "validation_90": {
+        "threshold": 0.010432394523396143,
+        "validation": {
+          "tp": 144,
+          "fn": 15,
+          "fp": 2266,
+          "tn": 7986,
+          "n": 10411,
+          "sensitivity": 0.9056603773584906,
+          "specificity": 0.778969957081545,
+          "flag_fraction": 0.2314859283450197
+        },
+        "test": {
+          "tp": 876,
+          "fn": 49,
+          "fp": 11352,
+          "tn": 13319,
+          "n": 25596,
+          "sensitivity": 0.947027027027027,
+          "specificity": 0.5398646183778525,
+          "flag_fraction": 0.47773089545241443
+        }
+      },
+      "validation_95": {
+        "threshold": 0.005637475629973188,
+        "validation": {
+          "tp": 152,
+          "fn": 7,
+          "fp": 3168,
+          "tn": 7084,
+          "n": 10411,
+          "sensitivity": 0.9559748427672956,
+          "specificity": 0.6909871244635193,
+          "flag_fraction": 0.3188934780520603
+        },
+        "test": {
+          "tp": 901,
+          "fn": 24,
+          "fp": 14090,
+          "tn": 10581,
+          "n": 25596,
+          "sensitivity": 0.9740540540540541,
+          "specificity": 0.42888411495277856,
+          "flag_fraction": 0.5856774496015003
+        }
+      }
+    },
+    "Emphysema": {
+      "original": {
+        "threshold": 0.19042588164957358,
+        "validation": {
+          "tp": 72,
+          "fn": 76,
+          "fp": 105,
+          "tn": 10158,
+          "n": 10411,
+          "sensitivity": 0.4864864864864865,
+          "specificity": 0.9897690733703596,
+          "flag_fraction": 0.01700124867928153
+        },
+        "test": {
+          "tp": 718,
+          "fn": 375,
+          "fp": 823,
+          "tn": 23680,
+          "n": 25596,
+          "sensitivity": 0.656907593778591,
+          "specificity": 0.9664122760478309,
+          "flag_fraction": 0.06020471948741991
+        }
+      },
+      "validation_90": {
+        "threshold": 0.013818388937421657,
+        "validation": {
+          "tp": 134,
+          "fn": 14,
+          "fp": 1213,
+          "tn": 9050,
+          "n": 10411,
+          "sensitivity": 0.9054054054054054,
+          "specificity": 0.8818084380785346,
+          "flag_fraction": 0.1293823840169052
+        },
+        "test": {
+          "tp": 1015,
+          "fn": 78,
+          "fp": 4808,
+          "tn": 19695,
+          "n": 25596,
+          "sensitivity": 0.9286367795059469,
+          "specificity": 0.8037791290862344,
+          "flag_fraction": 0.22749648382559776
+        }
+      },
+      "validation_95": {
+        "threshold": 0.007145112597914433,
+        "validation": {
+          "tp": 141,
+          "fn": 7,
+          "fp": 2201,
+          "tn": 8062,
+          "n": 10411,
+          "sensitivity": 0.9527027027027027,
+          "specificity": 0.7855402903634415,
+          "flag_fraction": 0.22495437518009798
+        },
+        "test": {
+          "tp": 1060,
+          "fn": 33,
+          "fp": 7383,
+          "tn": 17120,
+          "n": 25596,
+          "sensitivity": 0.969807868252516,
+          "specificity": 0.6986899563318777,
+          "flag_fraction": 0.32985622753555244
+        }
+      }
+    },
+    "Fibrosis": {
+      "original": {
+        "threshold": 0.11526696685634531,
+        "validation": {
+          "tp": 29,
+          "fn": 118,
+          "fp": 102,
+          "tn": 10162,
+          "n": 10411,
+          "sensitivity": 0.19727891156462585,
+          "specificity": 0.990062353858145,
+          "flag_fraction": 0.012582845067716838
+        },
+        "test": {
+          "tp": 61,
+          "fn": 374,
+          "fp": 206,
+          "tn": 24955,
+          "n": 25596,
+          "sensitivity": 0.14022988505747128,
+          "specificity": 0.9918127260442748,
+          "flag_fraction": 0.01043131739334271
+        }
+      },
+      "validation_90": {
+        "threshold": 0.005246837591473131,
+        "validation": {
+          "tp": 133,
+          "fn": 14,
+          "fp": 5623,
+          "tn": 4641,
+          "n": 10411,
+          "sensitivity": 0.9047619047619048,
+          "specificity": 0.45216289945440374,
+          "flag_fraction": 0.5528767649601383
+        },
+        "test": {
+          "tp": 412,
+          "fn": 23,
+          "fp": 12873,
+          "tn": 12288,
+          "n": 25596,
+          "sensitivity": 0.9471264367816092,
+          "specificity": 0.4883748658638369,
+          "flag_fraction": 0.5190264103766213
+        }
+      },
+      "validation_95": {
+        "threshold": 0.002641794550061081,
+        "validation": {
+          "tp": 140,
+          "fn": 7,
+          "fp": 7740,
+          "tn": 2524,
+          "n": 10411,
+          "sensitivity": 0.9523809523809523,
+          "specificity": 0.24590802805923617,
+          "flag_fraction": 0.7568917491115167
+        },
+        "test": {
+          "tp": 429,
+          "fn": 6,
+          "fp": 18318,
+          "tn": 6843,
+          "n": 25596,
+          "sensitivity": 0.9862068965517241,
+          "specificity": 0.2719685227137236,
+          "flag_fraction": 0.7324191279887482
+        }
+      }
+    },
+    "Pleural_Thickening": {
+      "original": {
+        "threshold": 0.11946867485753282,
+        "validation": {
+          "tp": 84,
+          "fn": 169,
+          "fp": 302,
+          "tn": 9856,
+          "n": 10411,
+          "sensitivity": 0.33201581027667987,
+          "specificity": 0.9702697381374287,
+          "flag_fraction": 0.03707616943617328
+        },
+        "test": {
+          "tp": 386,
+          "fn": 757,
+          "fp": 1513,
+          "tn": 22940,
+          "n": 25596,
+          "sensitivity": 0.33770778652668415,
+          "specificity": 0.9381262012840961,
+          "flag_fraction": 0.07419127988748242
+        }
+      },
+      "validation_90": {
+        "threshold": 0.012695948712348287,
+        "validation": {
+          "tp": 228,
+          "fn": 25,
+          "fp": 3937,
+          "tn": 6221,
+          "n": 10411,
+          "sensitivity": 0.9011857707509882,
+          "specificity": 0.6124237054538295,
+          "flag_fraction": 0.40005763135145517
+        },
+        "test": {
+          "tp": 1060,
+          "fn": 83,
+          "fp": 13809,
+          "tn": 10644,
+          "n": 25596,
+          "sensitivity": 0.9273840769903762,
+          "specificity": 0.43528401423138263,
+          "flag_fraction": 0.5809110798562276
+        }
+      },
+      "validation_95": {
+        "threshold": 0.007165813775659278,
+        "validation": {
+          "tp": 241,
+          "fn": 12,
+          "fp": 5944,
+          "tn": 4214,
+          "n": 10411,
+          "sensitivity": 0.9525691699604744,
+          "specificity": 0.4148454420161449,
+          "flag_fraction": 0.5940831812506003
+        },
+        "test": {
+          "tp": 1107,
+          "fn": 36,
+          "fp": 18017,
+          "tn": 6436,
+          "n": 25596,
+          "sensitivity": 0.968503937007874,
+          "specificity": 0.263198789514579,
+          "flag_fraction": 0.7471479918737303
+        }
+      }
+    },
+    "Hernia": {
+      "original": {
+        "threshold": 0.2974245160910414,
+        "validation": {
+          "tp": 11,
+          "fn": 11,
+          "fp": 4,
+          "tn": 10385,
+          "n": 10411,
+          "sensitivity": 0.5,
+          "specificity": 0.9996149773799211,
+          "flag_fraction": 0.0014407837863797907
+        },
+        "test": {
+          "tp": 31,
+          "fn": 55,
+          "fp": 16,
+          "tn": 25494,
+          "n": 25596,
+          "sensitivity": 0.36046511627906974,
+          "specificity": 0.9993727949823599,
+          "flag_fraction": 0.0018362244100640726
+        }
+      },
+      "validation_90": {
+        "threshold": 0.00115330483716772,
+        "validation": {
+          "tp": 20,
+          "fn": 2,
+          "fp": 1912,
+          "tn": 8477,
+          "n": 10411,
+          "sensitivity": 0.9090909090909091,
+          "specificity": 0.8159591876022716,
+          "flag_fraction": 0.18557295168571702
+        },
+        "test": {
+          "tp": 77,
+          "fn": 9,
+          "fp": 4632,
+          "tn": 20878,
+          "n": 25596,
+          "sensitivity": 0.8953488372093024,
+          "specificity": 0.8184241473931791,
+          "flag_fraction": 0.18397405844663228
+        }
+      },
+      "validation_95": {
+        "threshold": 0.001018921267290523,
+        "validation": {
+          "tp": 21,
+          "fn": 1,
+          "fp": 2173,
+          "tn": 8216,
+          "n": 10411,
+          "sensitivity": 0.9545454545454546,
+          "specificity": 0.7908364616421215,
+          "flag_fraction": 0.2107386418211507
+        },
+        "test": {
+          "tp": 77,
+          "fn": 9,
+          "fp": 5401,
+          "tn": 20109,
+          "n": 25596,
+          "sensitivity": 0.8953488372093024,
+          "specificity": 0.7882791062328499,
+          "flag_fraction": 0.21401781528363806
+        }
+      }
+    }
+  }
+}

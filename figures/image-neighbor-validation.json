@@ -1,0 +1,215 @@
+{
+  "baseline": {
+    "macro_auroc": 0.867755804578807,
+    "macro_auprc": 0.30368113403519387,
+    "evaluable_labels": 14
+  },
+  "results": [
+    {
+      "profile": "dino-224",
+      "neighbors": 128,
+      "standalone": {
+        "macro_auroc": 0.6915468451253658,
+        "macro_auprc": 0.101963498948146,
+        "evaluable_labels": 14
+      },
+      "adjusted": {
+        "macro_auroc": 0.8677733875338306,
+        "macro_auprc": 0.3037848473733364,
+        "evaluable_labels": 14
+      }
+    },
+    {
+      "profile": "dino-224",
+      "neighbors": 48,
+      "standalone": {
+        "macro_auroc": 0.6702852944656108,
+        "macro_auprc": 0.09461870436418876,
+        "evaluable_labels": 14
+      },
+      "adjusted": {
+        "macro_auroc": 0.8677473089620115,
+        "macro_auprc": 0.30332928326436,
+        "evaluable_labels": 14
+      }
+    },
+    {
+      "profile": "effb0-224",
+      "neighbors": 128,
+      "standalone": {
+        "macro_auroc": 0.6760984677359769,
+        "macro_auprc": 0.09299100508270959,
+        "evaluable_labels": 14
+      },
+      "adjusted": {
+        "macro_auroc": 0.8676991751590625,
+        "macro_auprc": 0.30338054010720533,
+        "evaluable_labels": 14
+      }
+    },
+    {
+      "profile": "effb0-224",
+      "neighbors": 48,
+      "standalone": {
+        "macro_auroc": 0.6541672336201383,
+        "macro_auprc": 0.0876965128939001,
+        "evaluable_labels": 14
+      },
+      "adjusted": {
+        "macro_auroc": 0.867681196966239,
+        "macro_auprc": 0.3032555088584413,
+        "evaluable_labels": 14
+      }
+    },
+    {
+      "profile": "dino-224",
+      "neighbors": 16,
+      "standalone": {
+        "macro_auroc": 0.6312331465220087,
+        "macro_auprc": 0.08342000129898597,
+        "evaluable_labels": 14
+      },
+      "adjusted": {
+        "macro_auroc": 0.8676457562985922,
+        "macro_auprc": 0.3026562431891304,
+        "evaluable_labels": 14
+      }
+    },
+    {
+      "profile": "effb0-224",
+      "neighbors": 16,
+      "standalone": {
+        "macro_auroc": 0.6116881703130235,
+        "macro_auprc": 0.0792986529155437,
+        "evaluable_labels": 14
+      },
+      "adjusted": {
+        "macro_auroc": 0.8676410820254336,
+        "macro_auprc": 0.3034259386090477,
+        "evaluable_labels": 14
+      }
+    }
+  ],
+  "best_by_finding": {
+    "Atelectasis": {
+      "baseline": 0.8680750968577686,
+      "adjusted": 0.8681553017453514
+    },
+    "Cardiomegaly": {
+      "baseline": 0.937660003502217,
+      "adjusted": 0.9376363689101983
+    },
+    "Effusion": {
+      "baseline": 0.914366855750135,
+      "adjusted": 0.9142595780976026
+    },
+    "Infiltration": {
+      "baseline": 0.7431166068024121,
+      "adjusted": 0.7436326881105841
+    },
+    "Mass": {
+      "baseline": 0.8920755624806825,
+      "adjusted": 0.891811090611886
+    },
+    "Nodule": {
+      "baseline": 0.8019171493411916,
+      "adjusted": 0.8018542189229807
+    },
+    "Pneumonia": {
+      "baseline": 0.7918247207843965,
+      "adjusted": 0.7923298537419212
+    },
+    "Pneumothorax": {
+      "baseline": 0.9025158052532101,
+      "adjusted": 0.9024044130281502
+    },
+    "Consolidation": {
+      "baseline": 0.8163783647291711,
+      "adjusted": 0.8159457380772843
+    },
+    "Edema": {
+      "baseline": 0.913845925446055,
+      "adjusted": 0.9137532912737383
+    },
+    "Emphysema": {
+      "baseline": 0.9436094235129604,
+      "adjusted": 0.943741095670356
+    },
+    "Fibrosis": {
+      "baseline": 0.8160614206711524,
+      "adjusted": 0.8155013759205941
+    },
+    "Pleural_Thickening": {
+      "baseline": 0.8458684796032956,
+      "adjusted": 0.8465015599379604
+    },
+    "Hernia": {
+      "baseline": 0.9612658493686504,
+      "adjusted": 0.9613008514250212
+    }
+  },
+  "paired_validation": {
+    "valid_replicates": 1000,
+    "patients": 3361,
+    "macro_auroc_ci95": [
+      0.859144874721461,
+      0.8751402535467807
+    ],
+    "macro_auprc_ci95": [
+      0.28554873588696084,
+      0.3280686906455423
+    ],
+    "paired_auroc_delta_ci95": [
+      -0.00015204644044196358,
+      0.00019611486821881905
+    ],
+    "paired_auprc_delta_ci95": [
+      -0.0006463850827903891,
+      0.0011752685209498023
+    ]
+  },
+  "context_plan_sha256": "5d374eaa1b47b00543502830eb708f5e357f4340f209e55d2dfbbd887c6f85d5",
+  "provenance": {
+    "dino-224": {
+      "task": "chest",
+      "manifest": "ce9240f220674c199b90cd483b5a8b8652395d5ba2dedb2f1ca0bb1c075618bc",
+      "backbone": "dino",
+      "size": 224,
+      "pretrained_sha256": "04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081",
+      "shape": [
+        112120,
+        5,
+        384
+      ],
+      "version": 1
+    },
+    "effb0-224": {
+      "task": "chest",
+      "manifest": "ce9240f220674c199b90cd483b5a8b8652395d5ba2dedb2f1ca0bb1c075618bc",
+      "backbone": "effb0",
+      "size": 224,
+      "pretrained_sha256": "d569899762ea9b1384ee07f4af64805cf8caa1c55f9253ebb1080dc40e87a2cd",
+      "shape": [
+        112120,
+        5,
+        1280
+      ],
+      "version": 1
+    }
+  },
+  "coverage": {
+    "dino-224": {
+      "minimum_unique_groups": 128,
+      "mean_unique_groups": 128.0
+    },
+    "effb0-224": {
+      "minimum_unique_groups": 128,
+      "mean_unique_groups": 128.0
+    }
+  },
+  "training_images": 76084,
+  "validation_images": 10411,
+  "validation_groups": 3361,
+  "improved_validation_auroc": true,
+  "official_test_evaluated": false
+}
