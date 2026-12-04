@@ -42,7 +42,7 @@ The 95% patient-bootstrap AUROC interval is **0.8039–0.8161**. The paired AURO
 Use the candidates from the [previous training commands](AUROC.md#reproduce-and-predict). The following commands reuse their artifacts and add the BioViL-T branch. Download the image model file with SHA-256 `146c244155c930bead77165442c3f3d799b8d26fd0aed627064dd8d53c3b8624`. [Pinned Microsoft image weights](https://huggingface.co/microsoft/BiomedVLP-BioViL-T/blob/7ea37f45d77abfb21c937ce6ced5c205357743f8/biovil_t_image_model_proj_size_128.pt)
 
 ```powershell
-$biovil = 'D:/weights/biovil-t.pt'
+$biovil = './weights/biovil-t.pt'
 $evaluation = "$experiment/evaluation/chest-biovil-lock"
 & $p -m medimage.auc_train chest --backbone biovil-t --cohort $cohort --pixels $pixels384 `
     --weights $biovil --output "$experiment/runs/chest-biovil-384" --epochs 5 --batch 24 `
@@ -98,7 +98,7 @@ AUROC improved for 13 of the 14 findings. Pneumonia and infiltration are still t
 The ConvNeXt weight file has SHA-256 `6652fd90fc9c23977659e58515778e16fbbcd43f0b01fc693089cebe6d64c2a9`. Prepare the previous candidates with the [BioViL-T commands](#reproduce-the-biovil-t-model) before adding the 224-pixel model.
 
 ```powershell
-$convnext = 'D:/weights/convnextv2-tiny.safetensors'
+$convnext = './weights/convnextv2-tiny.safetensors'
 $convnextEvaluation = "$experiment/evaluation/chest-convnext224-lock"
 & $p -m medimage.auc_train chest --backbone convnext-chest --cohort $cohort `
     --pixels "$search/pixels/chest" --weights $convnext `
@@ -136,7 +136,7 @@ CXR-CLIP provides separate checkpoints by architecture and pretraining data. Thi
 Use the file with SHA-256 `19ad633804daa3fd6d48d26a93d3731356eed8dfc836102b95d1c5965c144608`. The model reads 224-pixel grayscale images repeated across three channels. The classifier learns from the global average and maximum of the Swin feature grid. Fine-tune the last two stages on the same training data and evaluate each epoch on validation.
 
 ```powershell
-$cxrClip = 'D:/weights/swint_mc.tar'
+$cxrClip = './weights/swint_mc.tar'
 & $p -m medimage.auc_train chest --backbone cxr-clip-swin --cohort $cohort `
     --pixels "$search/pixels/chest" --weights $cxrClip `
     --output "$experiment/runs/chest-cxr-clip-swin224" --epochs 4 --batch 10 --accumulate 6 `
