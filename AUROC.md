@@ -54,10 +54,10 @@ Run the [previous training workflow](README.md#reproduce-the-experiment) first a
 ```powershell
 $PSNativeCommandUseErrorActionPreference = $true
 $ErrorActionPreference = 'Stop'
-$experiment = 'D:/experiments/chest-discrimination'
+$experiment = './experiments/chest-discrimination'
 $search = 'search-artifacts'
 $cohort = 'artifacts/cache/chest'
-$chex = 'D:/weights/chex-densenet121.pt'
+$chex = './weights/chex-densenet121.pt'
 $pixels224 = "$search/pixels/chest"
 $pixels384 = "$experiment/pixels/chest384"
 $parent = "$search/runs/chest/adaptation-reference/best.pt"
